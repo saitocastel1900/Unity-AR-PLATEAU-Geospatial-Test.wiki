@@ -1,10 +1,9 @@
-- 方法1:PLATEAU-SDK-for-Unityから入手する  
-https://github.com/Synesthesias/PLATEAU-SDK-for-Unity
+Plateauとは、国土交通省が主導する日本全国の3D都市モデルの設備・オープンデータ化プロジェクトのことらしい。  
 
-- 方法2:G空間情報センターで公開されている、PlateauProjectの3D都市モデルを入手する  
+G空間情報センターで公開されている、PlateauProjectの3D都市モデルを入手する  
 https://www.geospatial.jp/ckan/dataset/plateau
 
-- Zipデータの中身  
+- Zip形式データの中身  
 blog：建物データ  
 │  
 ├─lod1：テクスチャ無  
