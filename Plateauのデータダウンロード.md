@@ -1,6 +1,6 @@
 Plateauとは、国土交通省が主導する日本全国の3D都市モデルの設備・オープンデータ化プロジェクトのことらしい。  
 
-G空間情報センターで公開されている、PlateauProjectの3D都市モデルを入手する  
+- G空間情報センターで公開されている、PlateauProjectの3D都市モデルを入手する  
 https://www.geospatial.jp/ckan/dataset/plateau
 
 - Zip形式データの中身  
