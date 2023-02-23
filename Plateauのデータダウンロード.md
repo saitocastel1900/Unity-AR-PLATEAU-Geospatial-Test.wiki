@@ -2,7 +2,7 @@
 https://github.com/Synesthesias/PLATEAU-SDK-for-Unity
 
 - 方法2:G空間情報センターで公開されている、PlateauProjectの3D都市モデルを入手する  
-https://www.geospatial.jp/ckan/dataset/plateau-tokyo23ku
+https://www.geospatial.jp/ckan/dataset/plateau
 
 - Zipデータの中身  
 blog：建物データ  
