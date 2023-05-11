@@ -18,4 +18,5 @@ metadata
 train：道路のデータ  
 
 - 方法2:PLATEAU-SDK-for-Unityを使って、都市データをインポートする  
+![スクリーンショット 2023-05-12 043846](https://github.com/saitocastel1900/Unity-AR-PLATEAU-Geospatial-Test/assets/96648305/c3236a19-bb0d-4d0b-b559-d9fcb97616f8)  
 [https://synesthesias.github.io/PLATEAU-SDK-for-Unity/index.html]
